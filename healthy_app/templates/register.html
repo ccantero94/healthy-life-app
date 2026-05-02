@@ -1,0 +1,56 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Registro de Usuario</title>
+</head>
+<body>
+    <h2>Perfil y medidas corporales</h2>
+
+    <form method="post">
+
+        <label>Sexo:</label><br>
+        <select name="sex" required>
+            <option value="male">Hombre</option>
+            <option value="female">Mujer</option>
+        </select><br><br>
+
+        <label>Edad:</label><br>
+        <input type="number" name="age" required><br><br>
+
+        <label>Peso (kg):</label><br>
+        <input type="number" step="0.1" name="weight" required><br><br>
+
+        <label>Estatura (m):</label><br>
+        <input type="number" step="0.01" name="height" required><br><br>
+
+        <label>Peso objetivo (kg):</label><br>
+        <input type="number" step="0.1" name="target_weight" required><br><br>
+
+        <h3>Medidas corporales (cm)</h3>
+
+        <label>Bíceps:</label><br>
+        <input type="number" step="0.1" name="biceps" required><br><br>
+
+        <label>Muslo:</label><br>
+        <input type="number" step="0.1" name="thigh" required><br><br>
+
+        <label>Pecho:</label><br>
+        <input type="number" step="0.1" name="chest" required><br><br>
+
+        <label>Abdomen (cintura):</label><br>
+        <input type="number" step="0.1" name="waist" required><br><br>
+
+        <label>Cadera / Glúteo:</label><br>
+        <input type="number" step="0.1" name="hip" required><br><br>
+
+        <label>Pantorrilla:</label><br>
+        <input type="number" step="0.1" name="calf" required><br><br>
+
+        <button type="submit">Analizar resultados</button>
+    </form>
+</body>
+</html>
+

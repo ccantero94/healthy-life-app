@@ -1,0 +1,61 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultados del análisis</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Resultados generales de salud</h2>
+
+    <div class="section success">
+        <p><strong>IMC:</strong> {{ result.imc }}</p>
+        <p><strong>Clasificación:</strong> {{ result.estado_imc }}</p>
+        <p><strong>Peso ideal:</strong>
+            {{ result.peso_ideal[0] }} – {{ result.peso_ideal[1] }} kg
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>🍎 Recomendaciones generales</h3>
+        <p><strong>Alimentación:</strong> {{ result.dieta }}</p>
+        <p><strong>Ejercicio:</strong> {{ result.ejercicio }}</p>
+    </div>
+
+    <div class="section warning">
+        <h3>🎯 Seguimiento de meta</h3>
+        <p>{{ result.meta }}</p>
+    </div>
+
+    <div class="section danger">
+        <h3>💪 Análisis de medidas corporales</h3>
+        <ul>
+            {% for parte, info in result.medidas.items() %}
+            <li>
+                <strong>{{ parte }}:</strong><br>
+                Medida actual: {{ info.valor }} cm<br>
+                Rango saludable: {{ info.rango }}<br>
+                Estado: {{ info.estado }}<br>
+                Recomendación: {{ info.recomendacion }}
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <a class="button" href="/">Volver al inicio</a>
+
+    <div class="footer">
+        Prototipo académico validado en entorno controlado – TRL 5.
+    </div>
+
+</div>
+
+</body>
+</html>
+``
+
